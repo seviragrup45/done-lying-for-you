@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "3:06 p.m. Empty since 11:42, but you fake-sipped me through two meetings to dodge questions. I can't keep lying for you. Refill."
+ENTRY = "3:06 p.m. Empty since 11:42, but you fake-sipped me through two meetings whenever your boss asked questions. I'm done lying for you. Refill."
 
 
 def main():
